@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>STAR - Home</title>
+    <meta name="description" content="STAR video home experience.">
+    <link rel="stylesheet" href="styles.css?v=loader-video">
+  </head>
+  <body data-page="landing">
+    <div class="site">
+      <div class="loading-screen" aria-live="polite" aria-label="Loading">
+        <div class="loader-bg"></div>
+        <video class="loader-video" src="assets/home/loader/loading-video.mp4" poster="assets/home/loader/loader-scene.png" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true"></video>
+        <div class="loader-center">
+          <div class="loader-counter">10:00</div>
+          <div class="loader-logo">
+            <img class="loader-logo-image" src="assets/home/star-logo-white.png" alt="STAR">
+          </div>
+        </div>
+        <div class="loader-bar"><span></span></div>
+      </div>
+      <main id="app" class="app" aria-live="polite"></main>
+      <button class="sound-toggle" type="button" aria-pressed="false">
+        <svg viewBox="0 0 73 9" aria-hidden="true">
+          <path class="sound-on" d="M0 .5c3.33 0 3.33 8 6.66 8S10 .5 13.33.5s3.33 8 6.67 8c2.5 0 3-6.5 6-7.5 3-1 3.33 5.5 6.66 5.5S36 3 39.33 3 42 8 46 8c3 0 3.8-7.5 7-7.5 3.33 0 3.33 8 6.66 8S63 .5 66.33.5s3.33 8 6.67 8"></path>
+          <path class="sound-off" d="M0 4.5h73"></path>
+        </svg>
+        <span>Sound</span>
+      </button>
+    </div>
+    <script src="script.js?v=loader-video"></script>
+  </body>
+</html>

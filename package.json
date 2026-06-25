@@ -1,0 +1,22 @@
+{
+  "name": "star-static-lanyard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "check": "node --check script.js"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.6",
+    "@react-three/fiber": "^9.4.0",
+    "@react-three/rapier": "^2.2.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "meshline": "^3.3.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "three": "^0.181.2",
+    "vite": "^7.3.0"
+  },
+  "devDependencies": {}
+}

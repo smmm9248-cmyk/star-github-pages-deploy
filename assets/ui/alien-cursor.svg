@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" aria-hidden="true">
+  <defs>
+    <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#000000" flood-opacity="0.45"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#fff1dc" flood-opacity="0.28"/>
+    </filter>
+    <linearGradient id="skin" x1="34" y1="20" x2="96" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff8ee"/>
+      <stop offset="0.48" stop-color="#d9e7e2"/>
+      <stop offset="1" stop-color="#aebfba"/>
+    </linearGradient>
+  </defs>
+  <path filter="url(#soft-shadow)" fill="url(#skin)" stroke="#fff8ed" stroke-width="4" stroke-linejoin="miter" d="M55 19h18v2h13v5h11v6h8v7h7v10h5v17h-4v14h-8v13h-8v8h-7v8h-7v7H61v-7h-7v-8h-7v-8h-8v-8h-8V80h-8V66h-4V49h5V39h7v-7h8v-6h11v-5h5z"/>
+  <path fill="#12171a" stroke="#f8eee2" stroke-width="3" stroke-linejoin="miter" d="M30 61h16v4h10v8h8v18H52v-5H42v-6h-8V70h-4z"/>
+  <path fill="#12171a" stroke="#f8eee2" stroke-width="3" stroke-linejoin="miter" d="M98 61H82v4H72v8h-8v18h12v-5h10v-6h8V70h4z"/>
+  <path fill="none" stroke="#ffffff" stroke-opacity="0.36" stroke-width="2" d="M51 28h26M39 35h50M27 51v27M101 51v27"/>
+</svg>
